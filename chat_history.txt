@@ -1,0 +1,32 @@
+Bot: Hello! I am your Advanced AI Chatbot.
+You: hey
+Bot: Hello! How can I help you?
+You: what is the time
+Bot: Current time is 01:27 PM
+You: what is today's date
+Bot: Today's date is 26-05-2026
+You: calculate5=10
+Bot: Invalid calculation.
+You: calculate 100/5
+Bot: Result: 20.0
+You: motivate me
+Bot: Believe in yourself. You can do amazing things!
+Bot: Hello! I am your Advanced AI Chatbot.
+Bot: Hello! I am your Advanced AI Chatbot.
+You: hey
+Bot: Hello! How can I help you?
+You: motivate me
+Bot: Believe in yourself. You can do amazing things!
+You: tell me a joke
+Bot: Why do programmers hate bugs? Because they take too much debugging!
+Bot: Hello! I am your Advanced AI Chatbot.
+You: hey
+Bot: Hello! How can I help you?
+You: motivate me
+Bot: Believe in yourself. You can do amazing things!
+You: tell me a jole 
+Bot: Sorry, I didn't understand that.
+You: waht is the time
+Bot: Current time is 01:33 PM
+You: tellme a joke
+Bot: Why do programmers hate bugs? Because they take too much debugging!
